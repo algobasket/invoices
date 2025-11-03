@@ -1,0 +1,29 @@
+{
+  "name": "invoice-image-server",
+  "version": "1.0.0",
+  "description": "Standalone image server for serving invoice PNG files",
+  "main": "image-server.js",
+  "scripts": {
+    "start": "node image-server.js",
+    "dev": "nodemon image-server.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop invoice-image-server",
+    "pm2:restart": "pm2 restart invoice-image-server",
+    "pm2:delete": "pm2 delete invoice-image-server",
+    "pm2:logs": "pm2 logs invoice-image-server",
+    "pm2:monit": "pm2 monit",
+    "pm2:save": "pm2 save",
+    "pm2:startup": "pm2 startup"
+  },
+  "keywords": ["invoice", "image", "server"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
